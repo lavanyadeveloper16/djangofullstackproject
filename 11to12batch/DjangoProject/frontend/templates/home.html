@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+
+
+    <h1>welcome to the Django </h1>
+    {{name}}
+   
+    {% if say == "yes" %}
+    <h1>welcome {{name}}</h1>
+     
+    {% else %}
+      <h1>false statement</h1>
+
+    {% endif %}
+
+    {% for b in number %}
+    <p>The number is {{b}}</p>
+    <br>
+    {% endfor %}
+   
+{% endblock %}
